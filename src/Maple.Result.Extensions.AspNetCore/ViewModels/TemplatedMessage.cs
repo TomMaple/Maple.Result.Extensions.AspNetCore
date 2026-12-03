@@ -15,15 +15,15 @@ internal sealed record TemplatedMessage
     ///     Initializes a new instance of the <see cref="TemplatedMessage" /> class with the specified template identifier and
     ///     optional parameters.
     /// </summary>
-    /// <param name="TemplateId">The identifier of the message template.</param>
-    /// <param name="Params">
+    /// <param name="templateId">The identifier of the message template.</param>
+    /// <param name="params">
     ///     The optional collection of parameters (names and values) that might be required
     ///     to generate a message from the specific template.
     /// </param>
-    public TemplatedMessage(string TemplateId, IReadOnlyDictionary<string, object>? Params = null)
+    public TemplatedMessage(string templateId, IReadOnlyDictionary<string, object>? @params = null)
     {
-        this.TemplateId = TemplateId;
-        this.Params = Params;
+        TemplateId = templateId;
+        Params = @params;
     }
 
     /// <summary>
