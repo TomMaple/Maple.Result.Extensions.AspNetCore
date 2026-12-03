@@ -1,0 +1,50 @@
+# Dependabot configuration for automated dependency updates.
+# For more information, see: https://docs.github.com/en/code-security/dependabot
+#
+# Titles start with "chore(deps)", a conventional commit type that stays out of the release notes.
+# The 7-day cooldown skips releases younger than a week; it does not delay security updates.
+# NuGet minor and patch updates are grouped; majors arrive as separate pull requests.
+# The majors of the packages versioned with .NET are ignored (see below).
+
+version: 2
+updates:
+  # NuGet packages across src/ and tests/ project files.
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
+    cooldown:
+      default-days: 7
+    # Packages versioned with .NET: the major version is the .NET version (10.x = .NET 10). The projects target
+    # net10.0, so a major update means the next .NET; it comes by hand with the change of the target framework.
+    # Minor and patch updates (10.0.x) still arrive. A System.* package is named exactly: a wildcard would also
+    # catch packages with versions of their own (e.g., System.IO.Abstractions).
+    ignore:
+      - dependency-name: "Microsoft.Extensions.*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Microsoft.AspNetCore.*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      nuget-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+
+  # GitHub Actions used by the workflows.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(deps)"
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns:
+          - "*"
