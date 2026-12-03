@@ -1,26 +1,42 @@
 <Solution>
-  <Folder Name="/.github/" />
+  <Folder Name="/.github/">
+    <File Path=".github/dependabot.yml" />
+  </Folder>
+  <Folder Name="/.github/scripts/">
+    <File Path=".github/scripts/changes.py" />
+    <File Path=".github/scripts/conventional_commit.py" />
+    <File Path=".github/scripts/filter_sarif.py" />
+    <File Path=".github/scripts/release_state.py" />
+    <File Path=".github/scripts/version.py" />
+  </Folder>
   <Folder Name="/.github/workflows/">
     <File Path=".github/workflows/build-and-publish.yml" />
   </Folder>
   <Folder Name="/.resources/">
     <File Path=".resources/icon.png" />
   </Folder>
-  <Folder Name="/docs/">
+  <Folder Name="/root/">
+    <File Path=".editorconfig" />
+    <File Path=".git-blame-ignore-revs" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="cliff.toml" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
     <File Path="LICENSE" />
     <File Path="README.md" />
   </Folder>
-  <Folder Name="/Solution Items/">
-    <File Path=".editorconfig" />
-    <File Path=".gitignore" />
-    <File Path="global.json" />
+  <Folder Name="/samples/SampleWebApi/Controllers/">
+    <File Path="samples/SampleWebApi/Controllers/TestController.cs" />
+    <File Path="samples/SampleWebApi/Controllers/WeatherForecastController.cs" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/Maple.Result.Extensions.AspNetCore/Maple.Result.Extensions.AspNetCore.csproj" />
     <Project Path="src/Maple.Result.Extensions.Functions.Worker.AspNetCore/Maple.Result.Extensions.Functions.Worker.AspNetCore.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="tests/Maple.Result.Extensions.AspNetCore.Tests.Functional/Maple.Result.Extensions.AspNetCore.Tests.Functional.csproj" Id="b342445a-4062-45d2-9dae-1b6bd5e6d6d0" />
+    <File Path="tests/CodeCoverage.config" />
+    <Project Path="tests/Maple.Result.Extensions.AspNetCore.Tests.Functional/Maple.Result.Extensions.AspNetCore.Tests.Functional.csproj" />
     <Project Path="tests/Maple.Result.Extensions.AspNetCore.Tests.Unit/Maple.Result.Extensions.AspNetCore.Tests.Unit.csproj" />
     <Project Path="tests/Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Functional/Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Functional.csproj" />
     <Project Path="tests/Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Unit/Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Unit.csproj" />
