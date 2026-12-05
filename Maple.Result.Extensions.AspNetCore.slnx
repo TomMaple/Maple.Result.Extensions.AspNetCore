@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/.github/">
+    <File Path=".github/CODEOWNERS" />
     <File Path=".github/dependabot.yml" />
   </Folder>
   <Folder Name="/.github/scripts/">
@@ -10,7 +11,14 @@
     <File Path=".github/scripts/version.py" />
   </Folder>
   <Folder Name="/.github/workflows/">
-    <File Path=".github/workflows/build-and-publish.yml" />
+    <File Path=".github/workflows/ci.yml" />
+    <File Path=".github/workflows/codeql.yml" />
+    <File Path=".github/workflows/dependabot-auto-merge.yml" />
+    <File Path=".github/workflows/draft-release.yml" />
+    <File Path=".github/workflows/pr-lint.yml" />
+    <File Path=".github/workflows/publish.yml" />
+    <File Path=".github/workflows/scorecard.yml" />
+    <File Path=".github/workflows/workflow-lint.yml" />
   </Folder>
   <Folder Name="/.resources/">
     <File Path=".resources/icon.png" />
