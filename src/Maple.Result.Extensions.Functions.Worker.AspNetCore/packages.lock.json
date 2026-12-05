@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Maple.Result": {
+        "type": "Direct",
+        "requested": "[2.8.0, )",
+        "resolved": "2.8.0",
+        "contentHash": "/MP6UWRhq3meNnn47QdAvly9chfs6/S27/Pps0anwLm2W2oax8nlKKfoMyoCSplsKFpi9K5ITGBN05yWSeckyg=="
+      }
+    }
+  }
+}

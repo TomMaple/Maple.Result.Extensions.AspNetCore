@@ -8,9 +8,8 @@
 
     <PackageId>Maple.Result.Extensions.Functions.Worker.AspNetCore</PackageId>
     <Title>Provides mapping of the Maple.Result to the ASP.NET Core ActionResult in Azure Functions (isolated worker model) with ASP.NET Core integration.</Title>
-    <Description>Provides mapping of the Maple.Result to the ASP.NET Core ActionResult in Azure Functions (isolated worker model) with ASP.NET Core integration.</Description>
+    <Description>Maps Maple.Result to ASP.NET Core action results in Azure Functions (isolated worker model) with the ASP.NET Core integration.</Description>
     <Authors>Tom Maple</Authors>
-    <PublisherName>Tom Maple</PublisherName>
     <PackageIcon>icon.png</PackageIcon>
     <PackageTags>Result;Error;RFC-9457;RFC-7807;AzureFunctions</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
