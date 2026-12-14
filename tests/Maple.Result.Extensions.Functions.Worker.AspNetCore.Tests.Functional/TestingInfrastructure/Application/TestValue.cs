@@ -4,11 +4,15 @@ namespace Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Functional.T
 
 public sealed record TestValue
 {
+    #region constructors
+
     public TestValue(int id, string name)
     {
         Id = id;
         Name = name;
     }
+
+    #endregion
 
     [JsonPropertyName("id")]
     public int Id { get; init; }

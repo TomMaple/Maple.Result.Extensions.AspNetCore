@@ -14,11 +14,15 @@ namespace Maple.Result.Extensions.Functions.Worker.AspNetCore;
 /// </summary>
 internal sealed class ProblemDetailsResult : ObjectResult
 {
+    #region constructors
+
     internal ProblemDetailsResult(ProblemDetails problemDetails)
         : base(problemDetails)
     {
         StatusCode = problemDetails.Status;
     }
+
+    #endregion
 
     /// <inheritdoc />
     public override Task ExecuteResultAsync(ActionContext context)

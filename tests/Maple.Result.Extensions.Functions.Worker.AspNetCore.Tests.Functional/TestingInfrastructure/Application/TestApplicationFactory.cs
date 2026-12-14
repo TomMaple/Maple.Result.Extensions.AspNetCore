@@ -16,12 +16,20 @@ namespace Maple.Result.Extensions.Functions.Worker.AspNetCore.Tests.Functional.T
 /// </summary>
 internal sealed class TestApplicationFactory : IAsyncDisposable
 {
+    #region read-only fields
+
     private readonly WebApplication _application;
+
+    #endregion
+
+    #region constructors
 
     private TestApplicationFactory(WebApplication application)
     {
         _application = application;
     }
+
+    #endregion
 
     internal static async Task<TestApplicationFactory> CreateAsync(
         Action<ProblemDetailsContext>? customizeProblemDetails = null)

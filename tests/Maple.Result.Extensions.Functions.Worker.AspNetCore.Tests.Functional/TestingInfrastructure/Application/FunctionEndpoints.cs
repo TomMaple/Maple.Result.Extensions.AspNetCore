@@ -17,12 +17,8 @@ internal static class FunctionEndpoints
 {
     #region consts
 
-    private const string FailureTypeUri = "tag:test.com,2026:failure";
     private const string FailureInstanceUri = "https://test.com/instances/failure";
-
-    #endregion
-
-    #region read-only fields
+    private const string FailureTypeUri = "tag:test.com,2026:failure";
 
     private static readonly ActionResult CachedErrorResult = Result.FromError(CreateFailureError()).ToActionResult();
 

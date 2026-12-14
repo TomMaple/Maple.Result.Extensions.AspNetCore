@@ -8,6 +8,8 @@ namespace Maple.Result.Extensions.AspNetCore.ViewModels;
 /// </summary>
 internal sealed record ErrorDetail
 {
+    #region constructors
+
     /// <summary>
     ///     Initializes a new instance of the <see cref="ErrorDetail" /> class with the specified property pointer,
     ///     detail message, and optional templated message.
@@ -21,6 +23,8 @@ internal sealed record ErrorDetail
         Detail = detail;
         DetailTemplated = detailTemplated;
     }
+
+    #endregion
 
     /// <summary>
     ///     Gets the JSON Pointer which identifies the invalid property in the input data.

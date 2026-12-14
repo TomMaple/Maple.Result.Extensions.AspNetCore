@@ -11,6 +11,8 @@ namespace Maple.Result.Extensions.AspNetCore.ViewModels;
 /// </remarks>
 internal sealed record TemplatedMessage
 {
+    #region constructors
+
     /// <summary>
     ///     Initializes a new instance of the <see cref="TemplatedMessage" /> class with the specified template identifier and
     ///     optional parameters.
@@ -25,6 +27,8 @@ internal sealed record TemplatedMessage
         TemplateId = templateId;
         Params = @params;
     }
+
+    #endregion
 
     /// <summary>
     ///     Gets the identifier of the message template.
