@@ -13,7 +13,7 @@ public class TestController : ControllerBase
     public IActionResult GetUnauthenticated()
     {
         Result result = Error.Unauthenticated(
-            ErrorUri.Tag("tag:sample.org,2026-02-27:testing.unauthenticated"),
+            ErrorUri.Tag("tag:example.com,2026:errors:sample-web-api/testing/unauthenticated"),
             "Please sign in.",
             "The authentication token is missing or invalid.",
             null,
@@ -28,7 +28,7 @@ public class TestController : ControllerBase
     public IActionResult GetUnauthenticated2()
     {
         return Unauthorized(Error.Unauthenticated(
-            ErrorUri.Tag("tag:sample.org,2026-02-27:testing.unauthenticated"),
+            ErrorUri.Tag("tag:example.com,2026:errors:sample-web-api/testing/unauthenticated"),
             "Please sign in.",
             "The authentication token is missing or invalid."));
     }
