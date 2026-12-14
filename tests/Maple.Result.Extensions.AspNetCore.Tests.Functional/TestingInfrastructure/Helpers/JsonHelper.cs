@@ -8,7 +8,11 @@ namespace Maple.Result.Extensions.AspNetCore.Tests.Functional.TestingInfrastruct
 
 internal static class JsonHelper
 {
+    #region consts
+
     private const string TraceIdPropertyName = "traceId";
+
+    #endregion
 
     /// <summary>
     ///     Reads the response body and returns it as a normalized JSON text, with the non-deterministic

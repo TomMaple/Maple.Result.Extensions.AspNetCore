@@ -7,9 +7,13 @@ namespace Maple.Result.Extensions.AspNetCore.Tests.Functional.TestingInfrastruct
 
 public sealed class CustomMappingApplicationFixture : TestApplicationFixture
 {
+    #region consts
+
     internal const string ErrorTitleHeaderName = "x-error-title";
 
     private const string ValidationTypeUri = "tag:test.com,2026:validation";
+
+    #endregion
 
     private protected override Action<ResultMappingOptions>? ConfigureResultMapping => Configure;
 
