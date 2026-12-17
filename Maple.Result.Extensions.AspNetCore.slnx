@@ -23,6 +23,9 @@
   <Folder Name="/.resources/">
     <File Path=".resources/icon.png" />
   </Folder>
+  <Folder Name="/docs/">
+    <File Path="docs/conventions.md" />
+  </Folder>
   <Folder Name="/root/">
     <File Path=".editorconfig" />
     <File Path=".git-blame-ignore-revs" />
