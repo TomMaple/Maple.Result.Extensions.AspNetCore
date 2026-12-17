@@ -80,7 +80,7 @@ jobs:
         dotnet-version: 10.0.x
 
     - name: Initialize CodeQL
-      uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
         languages: csharp
         build-mode: manual
@@ -100,7 +100,7 @@ jobs:
         dotnet build src/Maple.Result.Extensions.Functions.Worker.AspNetCore/Maple.Result.Extensions.Functions.Worker.AspNetCore.csproj --configuration Release
 
     - name: Perform CodeQL analysis
-      uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
         category: "/language:csharp"
         output: ${{ env.SARIF_PATH }}
@@ -110,7 +110,7 @@ jobs:
       run: python3 -I .github/scripts/filter_sarif.py "${SARIF_PATH}/csharp.sarif"
 
     - name: Upload results
-      uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
         sarif_file: ${{ env.SARIF_PATH }}/csharp.sarif
         category: "/language:csharp"
@@ -133,13 +133,13 @@ jobs:
         persist-credentials: false
 
     - name: Initialize CodeQL
-      uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
         languages: actions
         build-mode: none
         queries: security-and-quality
 
     - name: Perform CodeQL analysis
-      uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
       with:
         category: "/language:actions"
