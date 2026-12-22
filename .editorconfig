@@ -53,6 +53,13 @@ resharper_braces_for_while = required_for_multiline
 resharper_braces_redundant = true
 
 #
+# Modifiers: in the default order of Roslyn (dotnet format), e.g. "public static new abstract". The order is written out
+# so that Rider / ReSharper follows it too: its own default puts "new" before "static".
+#
+csharp_preferred_modifier_order = public, private, protected, internal, file, const, static, extern, new, virtual, abstract, sealed, override, readonly, unsafe, required, volatile, async
+dotnet_diagnostic.IDE0036.severity = warning
+
+#
 # Code style
 #
 csharp_style_namespace_declarations = file_scoped
